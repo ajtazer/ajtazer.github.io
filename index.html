@@ -105,6 +105,11 @@
             gap: 0.85rem;
         }
 
+        /* Odd number of cards: the last one before PGP fills its row */
+        .project-grid .btn:nth-last-child(2):nth-child(odd) {
+            grid-column: 1 / -1;
+        }
+
         .btn {
             display: flex;
             flex-direction: column;
@@ -142,10 +147,15 @@
             font-size: 0.8rem;
             font-weight: 400;
             line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
         }
 
         .btn-updated {
-            color: #5a5a5a;
+            color: var(--text-secondary);
             font-size: 0.7rem;
             margin-top: 0.45rem;
         }
@@ -270,6 +280,21 @@
             <a href="https://github.com/ajtazer/tantei" class="btn" data-repo="tantei">
                 <span class="btn-title">tantei 探偵</span>
                 <span class="btn-subtitle">OSINT: squeeze truth out of bad footage</span>
+            </a>
+
+            <a href="https://scrape.bihari.xyz/" class="btn" data-repo="TrueCallerScraper">
+                <span class="btn-title">TrueCallerScraper</span>
+                <span class="btn-subtitle">Pull profile names off TrueCaller over ADB</span>
+            </a>
+
+            <a href="https://ajtazer.github.io/WebpUtil/" class="btn" data-repo="WebpUtil">
+                <span class="btn-title">WebpUtil</span>
+                <span class="btn-subtitle">Batch-convert a folder of images to WebP</span>
+            </a>
+
+            <a href="https://themoodapp.vercel.app/" class="btn" data-repo="MoodApp">
+                <span class="btn-title">MoodApp</span>
+                <span class="btn-subtitle">Share how you feel, one post at a time</span>
             </a>
 
             <a href="/pgp/" class="btn" style="grid-column: 1 / -1">
