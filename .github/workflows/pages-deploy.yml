@@ -9,7 +9,9 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-  # Daily rebuild so card "updated" times and new tagged repos stay fresh
+  # Daily rebuild so card "updated" times and new tagged repos stay fresh.
+  # GitHub disables this after 60 days without repo activity; re-enable it from the
+  # Actions tab. No keep-alive action on purpose: GitHub blocked the common one (ToS).
   schedule:
     - cron: "0 3 * * *"
 
@@ -44,6 +46,7 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
+        # Stay on v3: v4 drops dot-folders, which would remove .well-known (PGP key lookup)
         uses: actions/upload-pages-artifact@v3
         with:
           # Upload entire repository
