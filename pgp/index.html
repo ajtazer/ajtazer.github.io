@@ -56,7 +56,7 @@
     <div class="wrap">
         <a class="back" href="/">&larr; back</a>
         <h1>Reach me securely</h1>
-        <p class="who">Anuj Rawat &middot; <a href="mailto:me@bihari.xyz">me@bihari.xyz</a></p>
+        <p class="who">Anuj Rawat &middot; <!--email_off--><a href="mailto:me@bihari.xyz">me@bihari.xyz</a><!--/email_off--></p>
         <p class="lead">I accept PGP&#8209;encrypted email. Encrypt your message to the public key below and only I can read it. Useful for vulnerability reports, credentials, or anything sensitive.</p>
 
         <div class="label">Fingerprint &middot; verify before you trust it</div>
@@ -137,7 +137,7 @@ OwG+hRWPJQoqzeiUxBcQdRJAkN1Bri/zAcjf3Fo2Hz25f+naVXumJOodhKI=
 -----END PGP PUBLIC KEY BLOCK-----</pre>
         <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('key').innerText).then(()=>{this.innerText='copied ✓'})">copy public key</button>
 
-        <p class="foot">Encrypt to reach me at <a href="mailto:me@bihari.xyz" style="color:var(--text-secondary);">me@bihari.xyz</a>. If a message can&rsquo;t be decrypted with this key, it isn&rsquo;t from me.</p>
+        <p class="foot">Encrypt to this key to reach me at <!--email_off--><a href="mailto:me@bihari.xyz" style="color:var(--text-secondary);">me@bihari.xyz</a><!--/email_off-->. To confirm a message really came from me, verify its signature against this key.</p>
     </div>
 </body>
 </html>
